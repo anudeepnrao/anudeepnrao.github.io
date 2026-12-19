@@ -116,7 +116,7 @@
     if (window.innerWidth >= 768) setMenuOpen(false);
   });
 
-  /* Sticky navbar scroll-spy */
+  /* Sticky navbar scroll-spy — single deterministic active link */
   const sectionMap = {
     aboutMe: 'aboutMe',
     Prof_Exp: 'Prof_Exp',
@@ -127,42 +127,67 @@
 
   const sectionIds = Object.keys(sectionMap);
   const sections = sectionIds.map((id) => document.getElementById(id)).filter(Boolean);
+  let activeNavId = null;
+  let scrollTicking = false;
 
   function setActiveNav(navId) {
+    if (navId === activeNavId) return;
+    activeNavId = navId;
+
     desktopLinks.forEach((link) => {
-      link.classList.toggle('is-active', link.getAttribute('data-nav-link') === navId);
-    });
-    mobileLinks.forEach((link) => {
-      link.classList.toggle('is-active', link.getAttribute('data-mobile-link') === navId);
-    });
-  }
-
-  if ('IntersectionObserver' in window && sections.length > 0) {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            const targetNav = sectionMap[entry.target.id] || entry.target.id;
-            setActiveNav(targetNav);
-          }
-        });
-      },
-      { rootMargin: '-20% 0px -65% 0px', threshold: 0.01 }
-    );
-    sections.forEach((section) => observer.observe(section));
-  }
-
-  /* Ensure last section highlights when scrolled to the bottom */
-  window.addEventListener(
-    'scroll',
-    () => {
-      const reachedBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 24;
-      if (reachedBottom) {
-        setActiveNav('projects');
+      const isMatch = link.getAttribute('data-nav-link') === navId;
+      link.classList.toggle('is-active', isMatch);
+      if (isMatch) {
+        link.setAttribute('aria-current', 'location');
+      } else {
+        link.removeAttribute('aria-current');
       }
-    },
-    { passive: true }
-  );
+    });
+
+    mobileLinks.forEach((link) => {
+      const isMatch = link.getAttribute('data-mobile-link') === navId;
+      link.classList.toggle('is-active', isMatch);
+      if (isMatch) {
+        link.setAttribute('aria-current', 'location');
+      } else {
+        link.removeAttribute('aria-current');
+      }
+    });
+  }
+
+  function updateActiveSection() {
+    scrollTicking = false;
+    if (sections.length === 0) return;
+
+    const reachedBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 24;
+    if (reachedBottom) {
+      setActiveNav('projects');
+      return;
+    }
+
+    const navHeight = stickyNav ? stickyNav.getBoundingClientRect().height : 64;
+    const triggerY = navHeight + Math.min(window.innerHeight * 0.25, 160);
+    let currentId = sectionMap[sections[0].id] || sections[0].id;
+
+    sections.forEach((section) => {
+      if (section.getBoundingClientRect().top <= triggerY) {
+        currentId = sectionMap[section.id] || section.id;
+      }
+    });
+
+    setActiveNav(currentId);
+  }
+
+  function scheduleScrollSpy() {
+    if (scrollTicking) return;
+    scrollTicking = true;
+    window.requestAnimationFrame(updateActiveSection);
+  }
+
+  window.addEventListener('scroll', scheduleScrollSpy, { passive: true });
+  window.addEventListener('resize', scheduleScrollSpy, { passive: true });
+  window.addEventListener('hashchange', scheduleScrollSpy);
+  updateActiveSection();
 
   /* Projects Grid / List View Toggle */
   viewButtons.forEach((btn) => {

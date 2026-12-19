@@ -67,6 +67,9 @@
     --text-on-dark-muted: #cbd5e1;
     --accent: #1d4ed8;
     --accent-hover: #1e40af;
+    --btn-primary-bg: #1d4ed8;
+    --btn-primary-hover: #1e40af;
+    --btn-primary-text: #ffffff;
     --accent-soft: #eff6ff;
     --accent-border: #bfdbfe;
     --teal: #0f766e;
@@ -100,6 +103,9 @@
     --text-muted: #94a3b8;
     --accent: #60a5fa;
     --accent-hover: #93c5fd;
+    --btn-primary-bg: #2563eb;
+    --btn-primary-hover: #1d4ed8;
+    --btn-primary-text: #ffffff;
     --accent-soft: rgba(59, 130, 246, 0.14);
     --accent-border: rgba(96, 165, 250, 0.35);
     --teal: #2dd4bf;
@@ -223,8 +229,8 @@
     z-index: 200;
     padding: 0.65rem 1rem;
     border-radius: var(--radius-sm);
-    background-color: var(--accent);
-    color: #ffffff;
+    background-color: var(--btn-primary-bg);
+    color: var(--btn-primary-text);
     font-size: 0.875rem;
     font-weight: 600;
     text-decoration: none;
@@ -303,13 +309,16 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
+    max-width: 100%;
     margin-top: 1rem;
-    padding: 0.35rem 0.9rem;
-    border-radius: var(--radius-full);
+    padding: 0.4rem 0.95rem;
+    border-radius: var(--radius-lg);
     background-color: rgba(255, 255, 255, 0.08);
     border: 1px solid rgba(255, 255, 255, 0.16);
     color: var(--text-on-dark-muted);
     font-size: 0.875rem;
+    line-height: 1.4;
+    text-align: center;
   }
 
   /* Responsive Horizontal Social Buttons — Tap-sized, wraps cleanly on mobile */
@@ -424,10 +433,22 @@
     transition: background-color 0.15s ease, color 0.15s ease;
   }
 
-  .nav-link:hover,
   .nav-link.is-active {
     background-color: var(--accent-soft);
     color: var(--accent);
+    box-shadow: inset 0 -2px 0 var(--accent);
+  }
+
+  @media (hover: hover) {
+    .nav-link:hover {
+      background-color: var(--bg-subtle);
+      color: var(--text-primary);
+    }
+
+    .nav-link.is-active:hover {
+      background-color: var(--accent-soft);
+      color: var(--accent);
+    }
   }
 
   .icon-btn {
@@ -474,10 +495,22 @@
     transition: background-color 0.15s ease, color 0.15s ease;
   }
 
-  .nav-mobile-link:hover,
   .nav-mobile-link.is-active {
     background-color: var(--accent-soft);
     color: var(--accent);
+    box-shadow: inset 3px 0 0 var(--accent);
+  }
+
+  @media (hover: hover) {
+    .nav-mobile-link:hover {
+      background-color: var(--bg-subtle);
+      color: var(--text-primary);
+    }
+
+    .nav-mobile-link.is-active:hover {
+      background-color: var(--accent-soft);
+      color: var(--accent);
+    }
   }
 
   @media (min-width: 768px) {
@@ -647,6 +680,37 @@
     margin-top: 1.75rem;
   }
 
+  .pub-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+  }
+
+  .pub-profile-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    min-height: 2.25rem;
+    padding: 0.35rem 0.85rem;
+    border-radius: var(--radius-full);
+    background-color: var(--accent-soft);
+    border: 1px solid var(--accent-border);
+    color: var(--accent);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+  }
+
+  .pub-profile-link:hover {
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: var(--bg-surface);
+  }
+
   .pub-list {
     display: flex;
     flex-direction: column;
@@ -771,9 +835,9 @@
   }
 
   .btn-toggle.is-selected {
-    background-color: var(--accent);
-    border-color: var(--accent);
-    color: #ffffff;
+    background-color: var(--btn-primary-bg);
+    border-color: var(--btn-primary-bg);
+    color: var(--btn-primary-text);
   }
 
   .project-card {
@@ -815,6 +879,11 @@
   .project-media-logo {
     background-color: var(--bg-logo);
     padding: 1rem;
+  }
+
+  .project-media-contain {
+    background-color: var(--bg-subtle);
+    padding: 0.75rem;
   }
 
   .project-img {
@@ -871,8 +940,8 @@
     padding: 0.5rem 1.05rem;
     border-radius: var(--radius-sm);
     border: 1px solid transparent;
-    background-color: var(--accent);
-    color: #ffffff;
+    background-color: var(--btn-primary-bg);
+    color: var(--btn-primary-text);
     font-size: 0.875rem;
     font-weight: 600;
     text-decoration: none;
@@ -881,7 +950,7 @@
   }
 
   .btn-primary:hover {
-    background-color: var(--accent-hover);
+    background-color: var(--btn-primary-hover);
   }
 
   .btn-secondary {

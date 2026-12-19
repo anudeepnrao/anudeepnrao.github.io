@@ -76,7 +76,7 @@
       <a class="nav-brand" href="#aboutMe">Anudeep N Rao</a>
 
       <ul class="nav-links">
-        <li><a class="nav-link is-active" href="#aboutMe" data-nav-link="aboutMe">About</a></li>
+        <li><a class="nav-link is-active" href="#aboutMe" data-nav-link="aboutMe" aria-current="location">About</a></li>
         <li><a class="nav-link" href="#Prof_Exp" data-nav-link="Prof_Exp">Experience</a></li>
         <li><a class="nav-link" href="#edu" data-nav-link="edu">Education</a></li>
         <li><a class="nav-link" href="#projects" data-nav-link="projects">Projects</a></li>
@@ -107,7 +107,7 @@
 
     <div id="mobile-nav" class="nav-mobile-drawer hidden">
       <ul>
-        <li><a class="nav-mobile-link is-active" href="#aboutMe" data-mobile-link="aboutMe">About</a></li>
+        <li><a class="nav-mobile-link is-active" href="#aboutMe" data-mobile-link="aboutMe" aria-current="location">About</a></li>
         <li><a class="nav-mobile-link" href="#Prof_Exp" data-mobile-link="Prof_Exp">Experience</a></li>
         <li><a class="nav-mobile-link" href="#edu" data-mobile-link="edu">Education</a></li>
         <li><a class="nav-mobile-link" href="#projects" data-mobile-link="projects">Projects</a></li>
@@ -395,11 +395,11 @@
 
         <div class="grid-cards" data-projects-container>
           <article class="card project-card">
-            <div class="project-media">
+            <div class="project-media project-media-contain">
               <img
                 src="img/fp_prj_ant.jpg"
                 alt="Swastik Fractal Microstrip Antenna"
-                class="project-img"
+                class="project-img project-img-contain"
                 loading="lazy"
                 decoding="async"
                 data-fallback-img
@@ -458,7 +458,7 @@
             <div class="project-media">
               <img
                 src="img/tiva.webp"
-                alt="Digital storage oscilloscope"
+                alt="Digital Storage Oscilloscope"
                 class="project-img"
                 loading="lazy"
                 decoding="async"
@@ -468,7 +468,7 @@
             </div>
             <div class="project-body">
               <div>
-                <h4>Digital storage oscilloscope</h4>
+                <h4>Digital Storage Oscilloscope</h4>
                 <p class="text-sm mt-2">
                   Implemented using 0808 8-bit high speed (60 Msps) ADC and TIVA C Series 32-bit Cortex M4F
                   microcontroller. Initially MSP430G2 series ultra-low-power microcontroller was used.
@@ -487,8 +487,20 @@
         </div>
 
         <div class="card pub-card">
-          <div class="section-kicker">Selected Writing</div>
-          <h4>Publications</h4>
+          <div class="pub-header">
+            <div>
+              <div class="section-kicker">Selected Writing</div>
+              <h4>Publications</h4>
+            </div>
+            <a class="pub-profile-link" href="https://ieeexplore.ieee.org/author/352933117363364" target="_blank" rel="noopener noreferrer">
+              IEEE Author Profile
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" x2="21" y1="14" y2="3"></line>
+              </svg>
+            </a>
+          </div>
           <ul class="pub-list">
             <li class="pub-item">
               <span class="pub-title">Module based Operating Systems</span>
@@ -496,7 +508,7 @@
             </li>
             <li class="pub-item">
               <span class="pub-title">Integrated Design of Controller and Power Supply for USB Power Delivery</span>
-              <span class="tag-subtle">Publication</span>
+              <a class="inline-link text-sm" href="https://doi.org/10.1109/CSITSS64042.2024.10816810" target="_blank" rel="noopener noreferrer">IEEE Xplore (CSITSS 2024)</a>
             </li>
           </ul>
         </div>
