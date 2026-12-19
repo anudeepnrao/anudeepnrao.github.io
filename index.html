@@ -1,348 +1,519 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-
-<head profile="https://anudeepnrao.github.io">
-  <link rel="icon" type="image/png" href="/img/letter-a.png" />
+<head>
   <meta charset="utf-8">
-  <title>Anudeep N Rao</title>
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta http-equiv="X-UA-Compatible" content="chrome=1">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Anudeep N Rao">
+  <meta name="description" content="Anudeep N Rao — Senior Applications Engineer at GlobalFoundries. Design-Enablement, Process Design Kits (PDKs), Power, RF, ULP CMOS, Silicon Photonics, and Embedded Systems.">
   <meta name="author" content="Anudeep N Rao">
-
-
-
-  <!-- Styles -->
-	<link href='https://anudeepnrao.github.io/style.css' rel='stylesheet'>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
-    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-  <link href='https://fonts.googleapis.com/css?family=Merriweather:300' rel='stylesheet' type='text/css'>
-  <link href='https://fonts.googleapis.com/css?family=Noto+Sans' rel='stylesheet' type='text/css'>
-  <link href='https://fonts.googleapis.com/css?family=Raleway:100,300,400,600,700' rel='stylesheet' type='text/css'>
-  <link href='https://fonts.googleapis.com/css?family=Roboto:100,300' rel='stylesheet' type='text/css'>
-  <link href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css' rel='stylesheet'>
-	
-
+  <title>Anudeep N Rao</title>
+  <link rel="icon" type="image/png" href="/img/letter-a.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@300;400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="js/act.js" defer></script>
 </head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
 
-<body data-bs-spy="scroll" data-bs-target="#navscroll" data-bs-offset="0"
-  class="page-shell"
-  tabindex="0">
-  <!--<div class="fullscreen background" style="background-image: url(img/UT-backdrop.jpg);" data-img-width="3200" data-img-height="1620">  -->
-  <div class="fullscreen background hero-bg" data-img-width="2125"
-    data-img-height="1080">
-    <div class="content-a hero-content">
-      <div class="content-b hero-content-inner">
-        <div class="hero-profile-wrapper">
-          <img src="img/0.jpg" alt="anudeep" class="hero-profile-image"></img>
-        </div>
-        <h2 class="hero-name">Anudeep N Rao</h2>
-        <br>
-        <h4 class="hero-tagline">Researcher. Engineer. Entrepreneur.</h4>
-        <br>
-        <div class="collapse navbar-collapse"></div>
+  <!-- HERO HEADER -->
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-avatar-wrap">
+        <img
+          src="img/0.jpg"
+          alt="Anudeep N Rao"
+          class="hero-avatar-img"
+          width="120"
+          height="120"
+          decoding="async"
+          data-fallback-img
+        >
+        <span class="hero-avatar-fallback hidden" aria-hidden="true">AR</span>
+      </div>
 
-        <div class="container p-5 ">
-          <nav class="navbar navbar-lg navbar-light bg-light hero-social-nav">
-            <ul class="navbar-nav">
-              <li class="nav-item"><a class="nav-link" href="http://www.linkedin.com/in/anudeepnrao"
-                  title="Anudeep on LinkedIn" target="_blank"><i class="fa-brands fa-linkedin"></i><br>LinkedIn</a>
-              </li>
-              <li class="nav-item"><a class="nav-link" href="http://www.twitter.com/rao_anudeep"
-                  title="Anudeep on Twitter" target="_blank"><i class="fa-brands fa-twitter-square"></i><br>Twitter</a>
-              </li>
-              <li class="nav-item"><a class="nav-link" href="https://www.quora.com/Anudeep-Rao-4"
-                  title="Anudeep on Quora" target="_blank"><i class="fa-brands fa-quora"></i><br>Quora</a></li>
-              <li class="nav-item"><a class="nav-link" href="https://github.com/anudeepnrao" title="Anudeep on GitHub"
-                  target="_blank"><i class="fa-brands fa-github"></i><br>GitHub</a></li>
-            </ul>
-          </nav>
-        </div>
-        <br><br>
+      <h1 class="hero-name">Anudeep N Rao</h1>
+      <p class="hero-tagline">Researcher. Engineer. Entrepreneur.</p>
+      <p class="hero-role">Senior Applications Engineer @ GlobalFoundries · Bengaluru</p>
 
-        <!--<nav class="navbar navbar-inverse navbar-fixed-top" role="navigation">  -->
-        <nav class="navbar navbar-light justify-content-center">
-          <div class="container">
-            <!-- <a class="navbar-brand" href="index.html" style="font-family: 'Noto Sans' , sans-serif;font-size:24px;">Anudeep Zhang</a>   -->
-            <a class="more btn btn-outline-light" id="header__more" title="Learn more" href="#aboutMe">↓</a>
+      <!-- Responsive Horizontal Social Media Buttons -->
+      <nav class="social-nav" aria-label="Social profiles">
+        <ul class="social-list">
+          <li>
+            <a class="btn-social" href="https://www.linkedin.com/in/anudeepnrao" title="Anudeep on LinkedIn" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+              <span>LinkedIn</span>
+            </a>
+          </li>
+          <li>
+            <a class="btn-social" href="https://twitter.com/rao_anudeep" title="Anudeep on Twitter" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              <span>Twitter</span>
+            </a>
+          </li>
+          <li>
+            <a class="btn-social" href="https://www.quora.com/Anudeep-Rao-4" title="Anudeep on Quora" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.05 2C6.48 2 2.5 6.13 2.5 11.44c0 5.31 3.98 9.44 9.55 9.44 1.24 0 2.4-.2 3.45-.58.65 1.15 1.72 2.2 3.55 2.2 1.22 0 2.02-.48 2.45-.94l-.74-1.46c-.28.2-.65.34-1.08.34-.78 0-1.4-.45-1.89-1.18 2.31-1.67 3.76-4.53 3.76-7.82C21.55 6.13 17.6 2 12.05 2Zm0 15.8c-3.16 0-5.13-2.54-5.13-6.36 0-3.83 1.97-6.38 5.13-6.38s5.12 2.55 5.12 6.38c0 2.42-.8 4.44-2.16 5.5-.62-.76-1.44-1.36-2.6-1.36-1.15 0-2.05.54-2.53 1.28l.95 1.18c.26-.3.6-.5 1.07-.5.6 0 1.09.32 1.54.88-.44.2-.91.38-1.39.38Z"/></svg>
+              <span>Quora</span>
+            </a>
+          </li>
+          <li>
+            <a class="btn-social" href="https://github.com/anudeepnrao" title="Anudeep on GitHub" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.61-4.04-1.61-.55-1.38-1.33-1.75-1.33-1.75-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.49 1 .11-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .5Z"/></svg>
+              <span>GitHub</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
 
-          </div>
-        </nav>
+      <a class="hero-scroll-btn" title="Learn more" href="#aboutMe" aria-label="Scroll to About Me">↓</a>
+    </div>
+  </header>
+
+  <!-- STICKY NAVIGATION -->
+  <nav id="navscroll" class="site-nav" aria-label="Primary navigation">
+    <div class="container nav-inner">
+      <a class="nav-brand" href="#aboutMe">Anudeep N Rao</a>
+
+      <ul class="nav-links">
+        <li><a class="nav-link is-active" href="#aboutMe" data-nav-link="aboutMe">About</a></li>
+        <li><a class="nav-link" href="#Prof_Exp" data-nav-link="Prof_Exp">Experience</a></li>
+        <li><a class="nav-link" href="#edu" data-nav-link="edu">Education</a></li>
+        <li><a class="nav-link" href="#projects" data-nav-link="projects">Projects</a></li>
+        <li><a class="nav-link" href="pdf/Resume_Anudeep_N_Rao_2026.pdf" target="_blank" rel="noopener noreferrer">Resume</a></li>
+        <li><a class="nav-link" href="mailto:anudeep@anrlabs.co.in">Email</a></li>
+      </ul>
+
+      <div class="flex items-center gap-2">
+        <button type="button" class="icon-btn" data-action="toggle-theme" aria-label="Toggle color theme" aria-pressed="false" title="Toggle light/dark mode">
+          <svg class="icon-sun hidden" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn mobile-menu-btn" data-action="toggle-menu" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" x2="20" y1="6" y2="6"></line>
+            <line x1="4" x2="20" y1="12" y2="12"></line>
+            <line x1="4" x2="20" y1="18" y2="18"></line>
+          </svg>
+        </button>
       </div>
     </div>
-  </div>
 
-
-
-  <div class="navbar sticky-top navbar-light bg-light navscroll" id="navscroll">
-    <a class="navbar-brand" href="#">Anudeep N Rao</a>
-    <ul class="nav nav-pills">
-      <li class="nav-item"><a class="nav-link" href="#aboutMe">About</a></li>
-      <li class="nav-item"><a class="nav-link" href="#Prof_Exp">Experience</a></li>
-	    <li class="nav-item"><a class="nav-link" href="#edu">Education</a></li>
-      <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-      <li class="nav-item"><a class="nav-link" href="pdf/Resume_FS.pdf" target="_blank">Resume</a></li>
-      <li class="nav-item"><a class="nav-link" href="mailto:anudeepnrao01@gmail.com">Email</a></li>
-    </ul>
-  </div>
-
-  <div class="row center"  id="aboutMe">
-    <h2>Hi, I'm Anudeep. I like to build things and eat good food.</h2>
-    <p>My research currently lies in improving hardware design and simulation for RF
-      applications.
-      Aside from my research, I am interested in web design and photography.
-      I also occasionally work on random software projects, generally for open-source libraries.
-      Feel free to send me your inquiries over email.</p>
-    <!--<img class="img-responsive center-block" src="img/me.jpg"> -->
-  </div>
-  <section class="row">
-    <hr>
-    <div>
-      <h3>About Me</h3>
-      <p>I'm working as RF Engineer at AutoTEC Systems, located in Bengaluru.
-      </p>
+    <div id="mobile-nav" class="nav-mobile-drawer hidden">
       <ul>
-        <li>🔭 I’m currently working on … my profile repo</li>
-        <li>🌱 I’m currently learning … RTOS,symaphores and lot more</li>
-
-        <li>💬 Ask me about …anything you feel appropriate</li>
-        <li>📫 How to reach me: … anudeep@anrlabs.co.in or visit https://anrlabs.co.in (blog under development)</li>
-        <li>😄 Pronouns: … Dasanagu
-           Visheshanagu (Be Helpful Be Special)</li>
-        <li>⚡ Fun fact: … Estu antha helali 🤔 (How much should I tell)</li>
+        <li><a class="nav-mobile-link is-active" href="#aboutMe" data-mobile-link="aboutMe">About</a></li>
+        <li><a class="nav-mobile-link" href="#Prof_Exp" data-mobile-link="Prof_Exp">Experience</a></li>
+        <li><a class="nav-mobile-link" href="#edu" data-mobile-link="edu">Education</a></li>
+        <li><a class="nav-mobile-link" href="#projects" data-mobile-link="projects">Projects</a></li>
+        <li><a class="nav-mobile-link" href="pdf/Resume_Anudeep_N_Rao_2026.pdf" target="_blank" rel="noopener noreferrer">Resume</a></li>
+        <li><a class="nav-mobile-link" href="mailto:anudeep@anrlabs.co.in">Email</a></li>
       </ul>
     </div>
-  </section>
+  </nav>
 
-  
+  <main id="main-content">
+    <!-- INTRO & ABOUT ME -->
+    <section id="aboutMe" class="container section-intro">
+      <div class="intro-banner">
+        <h2 class="intro-title">Hi, I'm Anudeep. I like to build things and eat good food.</h2>
+        <p>
+          Enthusiastic learner having belief in sustainable development and innovation. I want to develop technologies
+          and products which aid in the betterment of mankind. Feel free to send me your inquiries over email.
+        </p>
+      </div>
 
-  <!--
+      <div class="card card-accent mb-6">
+        <div class="section-kicker">Profile</div>
+        <h3>About Me</h3>
+        <p class="mt-2">
+          I am a <strong>Senior Applications Engineer at GlobalFoundries</strong> in Bengaluru, where I guide customers
+          through <strong>Design-Enablement</strong> and <strong>Process Design Kits (PDKs)</strong> across
+          <strong>Power</strong>, <strong>RF (Radio Frequency)</strong>, <strong>ULP (Ultra-Low-Power) &amp;
+          Feature-rich CMOS</strong>, and <strong>Silicon Photonics</strong> platforms. Drawing on my earlier background
+          as a Radio Frequency Engineer at AutoTEC Systems and founder at ANR Labs, I bridge system-level RF/embedded
+          hardware with foundry-grade silicon design flows.
+        </p>
 
-	 -->
-  <section class="row">
-    <hr id="Prof_Exp">
-    <div>
-      <h3>Professional Experience</h3>
-      <div class="nav flex-column">
-        <div class="row align-items-start">
-          <div class="client column client-logo client-logo-gfs">
+        <ul class="about-list">
+          <li class="about-item">
+            <span class="about-emoji" aria-hidden="true">🔭</span>
+            <span>
+              <strong>Working on:</strong> Expanding my GitHub profile repository as a hub for open-source engineering
+              scripts, hardware notes, and technical docs (including
+              <a class="inline-link" href="https://anudeepnrao.github.io/FMCDOC/faq.html" target="_blank" rel="noopener noreferrer">FMCDOC</a>
+              for ANSI/VITA-57.1), alongside Design-Enablement/PDK workflows at GlobalFoundries.
+            </span>
+          </li>
+          <li class="about-item">
+            <span class="about-emoji" aria-hidden="true">🌱</span>
+            <span>
+              <strong>Learning:</strong> Mastering <strong>RTOS</strong> architecture and
+              <strong>synchronization primitives</strong> (semaphores, mutexes, inter-task messaging) for
+              deterministic, reliable embedded systems.
+            </span>
+          </li>
+          <li class="about-item">
+            <span class="about-emoji" aria-hidden="true">💬</span>
+            <span>
+              <strong>Ask me about:</strong> Design-Enablement, PDKs (Power, RF, ULP/CMOS, Silicon Photonics), RF
+              front-end design, FPGA/embedded prototyping.
+            </span>
+          </li>
+          <li class="about-item">
+            <span class="about-emoji" aria-hidden="true">📫</span>
+            <span>
+              <strong>Reach me:</strong>
+              <a class="inline-link" href="mailto:anudeep@anrlabs.co.in">anudeep@anrlabs.co.in</a>,
+              <a class="inline-link" href="mailto:anudeepnrao01@gmail.com">anudeepnrao01@gmail.com</a>, or
+              <a class="inline-link" href="https://anrlabs.co.in" target="_blank" rel="noopener noreferrer">https://anrlabs.co.in</a>
+              (blog under development).
+            </span>
+          </li>
+          <li class="about-item">
+            <span class="about-emoji" aria-hidden="true">😄</span>
+            <span><strong>Pronouns / Motto:</strong> Dasanagu Visheshanagu (Be Helpful, Be Special)</span>
+          </li>
+          <li class="about-item">
+            <span class="about-emoji" aria-hidden="true">⚡</span>
+            <span><strong>Fun fact:</strong> Estu antha helali 🤔 (How much should I tell)</span>
+          </li>
+        </ul>
+
+        <div class="profile-meta-grid">
+          <div>
+            <div class="meta-heading">Top Skills &amp; Recognition</div>
+            <div class="flex flex-wrap gap-2">
+              <span class="tag-award">GF Spotlight Award</span>
+              <span class="tag">CMOS</span>
+              <span class="tag">Semiconductor Engineering</span>
+              <span class="tag">Digital Circuit Design</span>
+            </div>
           </div>
-          <span class="company">
-            <h5><a href="https://gf.com">Globalfoundries</a>, Bengaluru — Senior Applications Engineer</h5>
-          </span>
-          <span class="company-time company-time-tight">FEB 2024 - PRESENT</span>
-          <br>
-          <p class="company-description">
-            Guiding customers with Design-Enablement and Process Design Kits across product lines like -
-            <ul>
-              <li>Power</li>
-              <li>RF (Radio Frequency)</li>
-              <li>ULP (ultra-low-power) and Feature-rich CMOS</li>
-              <li>Silicon Photonics</li>
+          <div>
+            <div class="meta-heading">Languages</div>
+            <div class="flex flex-wrap gap-2">
+              <span class="tag-subtle">English (Professional)</span>
+              <span class="tag-subtle">Kannada (Native)</span>
+              <span class="tag-subtle">Hindi</span>
+              <span class="tag-subtle">Sanskrit</span>
+              <span class="tag-subtle">Telugu</span>
+            </div>
+          </div>
+          <div>
+            <div class="meta-heading">Certifications</div>
+            <ul class="meta-list">
+              <li>Integrated Circuit Digital Design Methodology</li>
+              <li>Advanced C++</li>
+              <li>Industrial Automation</li>
+              <li>Diploma in Mental Health</li>
+              <li>Photoshop and Photography Digital Art Compositing</li>
             </ul>
-          </p>
-          <span class="underline"></span>
-        </div>
-        <div class="row align-items-start">
-          <div class="client column client-logo client-logo-ats">
           </div>
-          <span class="company">
-            <h5><a href="https://autotecsystems.com">AutoTEC Systems</a>, Bengaluru — RF Engineer</h5>
-          </span>
-          <span class="company-time company-time-tight">OCT 2019 - JUN 2022</span>
-          <br>
-          <p class="company-description">
-            RF Front-end design and Firmware development. Characterization and Documentation of RF Systems as per
-            AS9100D and MIL39012.
-          </p>
-          <span class="underline"></span>
         </div>
-        <div class="row align-items-start">
-          <div class="client column client-logo client-logo-anr">
-          </div>
-          <span class="company">
-            <h5><a href="https://anrlabs.co.in">ANR Labs</a>, Bengaluru — Founder/Engineer</h5>
-          </span>
-          <span class="company-time company-time-tight">FEB 2016 - PRESENT</span>
-          <br>
-          <p class="company-description">
-          <ul class="company-list-indented">
-            <li>Design and Development of Customised Evaluation Boards.</li>
-            <li>E-commerce Web Infrastructure Design.</li>
-          </ul>
-          </p>
-          <span class="underline"></span>
-        </div>
-
-
-        <div class="row align-items-start">
-          <div class="client column client-logo client-logo-abhyuditha">
-          </div>
-          <span class="company">
-            <h5><a href="#">Abhyuditha Tech Solutions</a>, Ujire — Lead Engineer</h5>
-          </span>
-          <span class="company-time company-time-tight">SEP 2018 - JUN 2019</span>
-          <br>
-          <p class="company-description">
-            R&D and Assembly Line Supervision.
-          </p>
-          <span class="underline"></span>
-        </div>
-
-
-        <div class="row align-items-start">
-          <div class="client column client-logo client-logo-rb">
-          </div>
-          <span class="company">
-            <h5><a href="https://www.bosch-softwaretechnologies.com/en/">Robert Bosch GmbH</a>, Bengaluru — Project
-              Intern</h5>
-          </span>
-          <span class="company-time company-time-tight">SEP 2018 - JUN 2019</span>
-          <br>
-          <p class="company-description">
-            DNOX SCR Systems Debugging using INCA and CANalyzer.
-          </p>
-          <span class="underline"></span>
-        </div>
-
       </div>
+    </section>
 
-  </section>
-  <section class="row">
-    <hr id="Vol_Exp">
-    <div>
-      <h3>Voluntary Experience</h3>
-      <div class="nav flex-column">
-        <div class="row align-items-start">
-          <div class="client column client-logo client-logo-sdmit">
+    <!-- PROFESSIONAL EXPERIENCE -->
+    <section id="Prof_Exp" class="section">
+      <div class="container">
+        <div class="mb-6">
+          <div class="section-kicker">Career</div>
+          <h3>Professional Experience</h3>
+        </div>
+
+        <div class="stack">
+          <article class="card card-accent">
+            <div class="role-top">
+              <div class="role-title">
+                <a class="role-company-link" href="https://gf.com" target="_blank" rel="noopener noreferrer">GlobalFoundries</a>,
+                Bengaluru — Senior Applications Engineer
+              </div>
+              <span class="date-badge date-badge-current">SEP 2024 – PRESENT</span>
+            </div>
+            <p>Guiding customers with Design-Enablement and Process Design Kits across Power, RF, ULP &amp; Feature-rich CMOS, and Silicon Photonics:</p>
+            <ul class="bullet-list">
+              <li>Design &amp; Technology Support — helping clients adopt and integrate their design flows for GF technologies.</li>
+              <li>EDA tool integration — working with EDA vendors for simulation, layout, and verification enablements.</li>
+              <li>Technical issue resolution — debugging and resolving silicon-to-model mismatches or PDK-related issues.</li>
+              <li>Collaboration with design and process teams — to ensure accurate representation of process characteristics in design kits.</li>
+            </ul>
+
+            <div class="sub-role">
+              <div class="role-top">
+                <div class="sub-role-title">Intern — Applications Engineering</div>
+                <span class="date-badge">FEB 2024 – SEP 2024</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="role-top">
+              <div class="role-title">
+                <a class="role-company-link" href="https://anrlabs.co.in" target="_blank" rel="noopener noreferrer">ANR Labs</a>,
+                Bengaluru — Founder
+              </div>
+              <span class="date-badge">FEB 2016 – JAN 2024</span>
+            </div>
+            <ul class="bullet-list">
+              <li>Design and Development of Customised Evaluation Boards.</li>
+              <li>E-commerce Web Infrastructure Design.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="role-top">
+              <div class="role-title">
+                <a class="role-company-link" href="https://autotecsystems.com" target="_blank" rel="noopener noreferrer">AutoTEC Systems</a>,
+                Bengaluru — Radio Frequency Engineer
+              </div>
+              <span class="date-badge">SEP 2019 – JUN 2022</span>
+            </div>
+            <ul class="bullet-list">
+              <li>Design and develop RF frontend, signal conditioning, and generation systems.</li>
+              <li>Manage project design and test documentation as per AS9100-D aerospace defence standards and MIL39012.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="role-top">
+              <div class="role-title">Abhyuditha Tech Solutions, Ujire — Lead Engineer</div>
+              <span class="date-badge">SEP 2018 – JUN 2019</span>
+            </div>
+            <ul class="bullet-list">
+              <li>Design and develop Main Control Unit and Solar Charge Controller; R&amp;D and Assembly Line Supervision.</li>
+              <li>Full-stack development and ICANN correspondence of the ATS website and a complete E-Commerce system.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="role-top">
+              <div class="role-title">
+                <a class="role-company-link" href="https://www.bosch-softwaretechnologies.com/en/" target="_blank" rel="noopener noreferrer">Bosch India (Robert Bosch GmbH)</a>,
+                Bengaluru — Internship Project
+              </div>
+              <span class="date-badge">JUL 2018 – AUG 2018</span>
+            </div>
+            <p>Pre-filter clog/blockage detection in AdBlue channels of DeNOX SCR systems (debugging using INCA and CANalyzer).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- VOLUNTARY EXPERIENCE -->
+    <section id="Vol_Exp" class="section">
+      <div class="container">
+        <div class="mb-6">
+          <div class="section-kicker">Community</div>
+          <h3>Voluntary Experience</h3>
+        </div>
+
+        <article class="card">
+          <div class="role-top">
+            <div class="role-title">
+              <a class="role-company-link" href="https://sdmit.in" target="_blank" rel="noopener noreferrer">SDM Institute of Technology</a>,
+              Ujire — Technical Co-ordinator
+            </div>
+            <span class="date-badge">SEP 2017 – APR 2018</span>
           </div>
-          <span class="company">
-            <h5><a href="https://sdmit.in">SDM Institute of Technology</a>, Ujire — Technical Co-ordinator</h5>
-          </span>
-          <span class="company-time company-time-tight">SEP 2017 - APR 2018</span>
-          <br>
-          <p class="company-description">
+          <p>
             Technical coordinator for Teachers' Day Celebration (5th September 2017) and Annual Day Celebrations
-            (26th &27th April 2018).
+            (26th &amp; 27th April 2018).
           </p>
-          <span class="underline"></span>
+        </article>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="edu" class="section">
+      <div class="container">
+        <div class="mb-6">
+          <div class="section-kicker">Academic Background</div>
+          <h3>Education</h3>
+        </div>
+
+        <div class="stack">
+          <article class="card card-accent">
+            <div class="role-top">
+              <div class="role-title">
+                <a class="role-company-link" href="https://rvce.edu.in" target="_blank" rel="noopener noreferrer">RV College of Engineering</a>,
+                Bengaluru — Master of Technology (MTech)
+              </div>
+              <span class="date-badge">FEB 2023 – DEC 2024</span>
+            </div>
+            <p>VLSI and Embedded Systems</p>
+          </article>
+
+          <article class="card">
+            <div class="role-top">
+              <div class="role-title">
+                <a class="role-company-link" href="https://sdmit.in" target="_blank" rel="noopener noreferrer">SDM Institute of Technology (SDMIT)</a>,
+                Ujire — Bachelor of Engineering (BE)
+              </div>
+              <span class="date-badge">AUG 2015 – JUN 2019</span>
+            </div>
+            <p>Electronics and Communications Engineering</p>
+          </article>
+
+          <article class="card">
+            <div class="role-top">
+              <div class="role-title">Jain PU College — Intermediate</div>
+              <span class="date-badge">2013 – 2015</span>
+            </div>
+            <p>PCME (Physics, Chemistry, Mathematics, Electronics)</p>
+          </article>
+
+          <article class="card">
+            <div class="role-top">
+              <div class="role-title">Kendriya Vidyalaya NAL — High School</div>
+              <span class="date-badge">2012 – 2013</span>
+            </div>
+            <p>Secondary School Education</p>
+          </article>
         </div>
       </div>
-    </div>
-  </section>
-	<section class="row">
-		<hr id="edu">
-		<div>
-      <h3>Education</h3>
-      <div class="nav flex-column">
-        <div class="row align-items-start">
-          <div class="client column client-logo client-logo-rvce">
+    </section>
+
+    <!-- PROJECTS & PUBLICATIONS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+          <div>
+            <div class="section-kicker">Work &amp; Research</div>
+            <h3>Projects &amp; Publications</h3>
           </div>
-          <span class="company">
-            <h5><a href="https://rvce.edu.in">RV College of Engineering</a>, Bengaluru — Master of Technology (MTech)</h5>
-          </span>
-          <span class="company-time company-time-tight">FEB 2023 - DEC 2024</span>
-          <br>
-          <p class="company-description">
-            VLSI and Embedded Systems
-          </p>
-          <span class="underline"></span>
-        </div>
-	      <div class="row align-items-start">
-          <div class="client column client-logo client-logo-sdmit">
+          <div class="view-toggle-group" role="group" aria-label="Project layout view">
+            <button type="button" class="btn-toggle is-selected" data-view-mode="grid" aria-pressed="true">Grid View</button>
+            <button type="button" class="btn-toggle" data-view-mode="list" aria-pressed="false">List View</button>
           </div>
-          <span class="company">
-            <h5><a href="https://sdmit.in">SDM Institute of Technology</a>, Ujire — Bachelor of Engineering (BE)</h5>
-          </span>
-          <span class="company-time company-time-tight">AUG 2015 - JUN 2019</span>
-          <br>
-          <p class="company-description">
-            Electronics and Communication Engineering
-          </p>
-          <span class="underline"></span>
+        </div>
+
+        <div class="grid-cards" data-projects-container>
+          <article class="card project-card">
+            <div class="project-media">
+              <img
+                src="img/fp_prj_ant.jpg"
+                alt="Swastik Fractal Microstrip Antenna"
+                class="project-img"
+                loading="lazy"
+                decoding="async"
+                data-fallback-img
+              >
+              <span class="project-media-fallback hidden">RF &amp; Fractal Antenna</span>
+            </div>
+            <div class="project-body">
+              <div>
+                <h4>Swastik Fractal Microstrip Antenna for size reduction &amp; enhancement of bandwidth</h4>
+                <p class="text-sm mt-2">
+                  Swastik microstrip fractal antenna was designed and simulated hierarchically for bandwidth improvement
+                  and to operate at multiple frequencies with a reduction in the effective area of metal (copper) for
+                  low-frequency operation.
+                </p>
+                <div class="tag-row">
+                  <span class="tag">Proximity Coupling</span>
+                  <span class="tag">Fractal</span>
+                </div>
+              </div>
+              <div class="mt-4">
+                <a href="pdf/anr_prj_ece_compressed.pdf" target="_blank" rel="noopener noreferrer" class="btn-primary">View Project</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-media project-media-logo">
+              <img
+                src="img/redhat-logo.png"
+                alt="Module Based Operating Systems"
+                class="project-img project-img-contain"
+                loading="lazy"
+                decoding="async"
+                data-fallback-img
+              >
+              <span class="project-media-fallback hidden">NOSCONF 2016 · OS</span>
+            </div>
+            <div class="project-body">
+              <div>
+                <h4>Module Based Operating Systems</h4>
+                <p class="text-sm mt-2">
+                  NOSCONF 2016 International Open Source Conference
+                </p>
+                <div class="tag-row">
+                  <span class="tag">Operating Systems</span>
+                  <span class="tag">RedHat Linux</span>
+                </div>
+              </div>
+              <div class="mt-4">
+                <a href="https://codeandtalk.com/v/nos-conf-2016/lightening-talks-12" target="_blank" rel="noopener noreferrer" class="btn-primary">View Project</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-media">
+              <img
+                src="img/tiva.webp"
+                alt="Digital storage oscilloscope"
+                class="project-img"
+                loading="lazy"
+                decoding="async"
+                data-fallback-img
+              >
+              <span class="project-media-fallback hidden">60 Msps ADC · TIVA C</span>
+            </div>
+            <div class="project-body">
+              <div>
+                <h4>Digital storage oscilloscope</h4>
+                <p class="text-sm mt-2">
+                  Implemented using 0808 8-bit high speed (60 Msps) ADC and TIVA C Series 32-bit Cortex M4F
+                  microcontroller. Initially MSP430G2 series ultra-low-power microcontroller was used.
+                </p>
+                <div class="tag-row">
+                  <span class="tag">TIVA</span>
+                  <span class="tag">ARM Cortex M4F</span>
+                  <span class="tag">MSP430G2</span>
+                </div>
+              </div>
+              <div class="mt-4">
+                <a href="https://github.com/anudeepnrao" target="_blank" rel="noopener noreferrer" class="btn-primary">View on GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="card pub-card">
+          <div class="section-kicker">Selected Writing</div>
+          <h4>Publications</h4>
+          <ul class="pub-list">
+            <li class="pub-item">
+              <span class="pub-title">Module based Operating Systems</span>
+              <a class="inline-link text-sm" href="https://codeandtalk.com/v/nos-conf-2016/lightening-talks-12" target="_blank" rel="noopener noreferrer">NOSCONF 2016 Talk</a>
+            </li>
+            <li class="pub-item">
+              <span class="pub-title">Integrated Design of Controller and Power Supply for USB Power Delivery</span>
+              <span class="tag-subtle">Publication</span>
+            </li>
+          </ul>
         </div>
       </div>
-    </div>
-	</section>
-  <section class="row">
-    <hr id="projects_hr" class="small" />
-    <h3>Projects</h3>
-    <button id="list-view" class="liogr btn btn-outline-primary">List View</button>
-      <button id="grid-view" class="liogr btn btn-outline-primary">Grid View</button>
-    <div id="projects" class="row">
-      
-      <div class="project">
-        <img src="img/fp_prj_ant.jpg" alt="Fractal Antenna" class="prj_img">
-        <h2 class="project-title">Swastik Fractal Microstrip Antenna for size reduction & enhancement
-          of bandwidth</h2>
-        <p class="project-description">Swastik microstrip fractal antenna was designed and simulated
-          hierarchically for bandwidth improvement and to operate at multiple
-          frequencies with a reduction in the effective area of metal (copper) for
-          low-frequency operation.</p>
-        <h3 class="tech-used">Technologies Used</h3>
-        <ul>
-          <li>Proximity Coupling</li>
-          <li>Fractal</li>
-          <!-- Add more as needed -->
-        </ul>
-        <a href="pdf/anr_prj_ece_compressed.pdf" target="_blank" class="btn btn-primary project-link">View Project</a>
-      </div>
-      <div class="project">
-        <img src="img/redhat-logo.png" alt="Project Image" class="prj_img">
-        <h2 class="project-title">Module Based Operating Systems</h2>
-        <p class="project-description">NOSCONF 2016 International Open Source Conference</p>
-        <h3 class="tech-used">Technologies Used</h3>
-        <ul>
-          <li>Operating Systems</li>
-          <li>RedHat Linux</li>
-          <!-- Add more as needed -->
-        </ul>
-        <a href="https://codeandtalk.com/v/nos-conf-2016/lightening-talks-12" class="btn btn-primary project-link">View Project</a>
-      </div>
-      <div class="project">
-        <img src="img/tiva.webp" alt="Project Image" class="prj_img">
-        <h2 class="project-title">Digital storage oscilloscope</h2>
-        <p class="project-description"> implemented using 0808 8-bit high speed (60 Msps) ADC and
-          TIVA C Series 32 bit Cortex M4F microcontroller. Initially MSP430G2 series ultra-low-power microcontroller was used.
-          </p>
-        <h3 class="tech-used">Technologies Used</h3>
-        <ul>
-          <li>TIVA</li>
-          <li>ARM Cortex M4F</li>
-          <!-- Add more as needed -->
-        </ul>
-        <a href="project-link" class="btn btn-primary project-link">View Project</a>
-      </div>
-      
-    </div>
-  </section>
+    </section>
+  </main>
 
-  </div>
-  <section>
-    <span class="footer-spacer"></span>
-  </section>
-  <section>
-    <span class="footer-spacer"></span>
-  </section>
-
-
-  <footer>
-    <div class="container">
-      <p>Anudeep N Rao © 2026</p>
+  <footer class="site-footer">
+    <div class="container flex flex-wrap items-center justify-between gap-4">
+      <span>Anudeep N Rao &copy; 2026</span>
+      <div class="flex flex-wrap items-center gap-3">
+        <a href="pdf/Resume_Anudeep_N_Rao_2026.pdf" target="_blank" rel="noopener noreferrer" class="btn-secondary">Resume PDF</a>
+        <button type="button" class="btn-secondary" data-action="copy-email" data-email="anudeep@anrlabs.co.in">Copy Email</button>
+      </div>
     </div>
   </footer>
 
-  <script src="https://kit.fontawesome.com/729db7966b.js" crossorigin="anonymous"></script>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
-    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
-    crossorigin="anonymous"></script>
-    <script src="js/act.js" defer></script>
-  <script>
-    var scrollSpy = new bootstrap.ScrollSpy(document.body, {
-      target: '#navscroll'
-    })
-  </script>
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
 </body>
-
 </html>
